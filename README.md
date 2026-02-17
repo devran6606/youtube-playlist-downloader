@@ -27,7 +27,7 @@ Download entire YouTube playlists at the **highest available quality** (4K/1080p
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/youtube-playlist-downloader.git
+git clone https://github.com/devran006/youtube-playlist-downloader.git
 cd youtube-playlist-downloader
 npm install
 ```
